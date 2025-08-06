@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard Semestral</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Libre+Baskerville&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Libre Baskerville', serif;
+      background: #fefcf7 url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+      color: #3e3e3e;
+      line-height: 1.6;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      margin-bottom: 0.2rem;
+      color: #6b4e3d;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #7d6e67;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section h2 {
+      border-bottom: 2px solid #d8cfc4;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+      color: #5a4633;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff8f0;
+      box-shadow: 0 0 5px rgba(0,0,0,0.05);
+    }
+
+    table, th, td {
+      border: 1px solid #e0dcd3;
+    }
+
+    th, td {
+      padding: 0.8rem;
+      text-align: center;
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .course-box {
+      background: #fefaf4;
+      border: 1px solid #e6e0d5;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .course-box h3 {
+      margin-top: 0;
+      font-family: 'Playfair Display', serif;
+      color: #554536;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+    }
+
+    .calendar, .notes {
+      background: #fffdf8;
+      padding: 1rem;
+      border: 1px solid #e8e3d8;
+      border-radius: 6px;
+    }
+
+    a {
+      color: #7d5e50;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mi Semestre: 2025 - Segundo Cuatrimestre</h1>
+    <p>Dashboard personal de organización académica</p>
+  </header>
+
+  <section class="section">
+    <h2>🕒 Horario de Clases</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Hora / Día</th>
+          <th>Lunes</th>
+          <th>Martes</th>
+          <th>Miércoles</th>
+          <th>Jueves</th>
+          <th>Viernes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>8:00 - 10:00</td>
+          <td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td>10:00 - 12:00</td>
+          <td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <tr>
+          <td>12:00 - 14:00</td>
+          <td></td><td></td><td></td><td></td><td></td>
+        </tr>
+        <!-- Agrega más filas si necesitás -->
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <h2>📚 Cursos del Semestre</h2>
+    <div class="courses">
+      <div class="course-box">
+        <h3>Ciudad y Paisaje 4</h3>
+        <p>Descripción del curso...</p>
+        <ul>
+          <li><a href="#">Enlace a Classroom</a></li>
+          <li><a href="#">Material de estudio</a></li>
+        </ul>
+      </div>
+      <div class="course-box">
+        <h3>Diseño en Realidad Extendida</h3>
+        <p>Descripción del curso...</p>
+        <ul>
+          <li><a href="#">Repositorio</a></li>
+        </ul>
+      </div>
+      <div class="course-box">
+        <h3>Poética del Habitar</h3>
+        <p>Descripción del curso...</p>
+        <ul>
+          <li><a href="#">Bibliografía</a></li>
+        </ul>
+      </div>
+      <div class="course-box">
+        <h3>Práctica en Obras 2</h3>
+        <p>Descripción del curso...</p>
+      </div>
+      <div class="course-box">
+        <h3>Debates en Arquitectura</h3>
+        <p>Descripción del curso...</p>
+      </div>
+      <div class="course-box">
+        <h3>Taller 7</h3>
+        <p>Descripción del curso...</p>
+        <ul>
+          <li><a href="#">Drive Taller</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>📅 Fechas Clave</h2>
+    <div class="calendar">
+      <ul>
+        <li>📌 Entrega 1: [Fecha] - [Curso]</li>
+        <li>📌 Parcial: [Fecha] - [Curso]</li>
+        <li>📌 Otro evento: [Fecha] - [Descripción]</li>
+      </ul>
+    </div>
+  </section>
+
+</body>
+</html>
